@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Stopwatch App</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+    <div class="logo">⏱ Stopwatch</div>
+</nav>
+
+<!-- STOPWATCH -->
+<div class="container">
+    <div class="stopwatch">
+        <h1 id="display">00:00:00</h1>
+
+        <div class="buttons">
+            <button onclick="start()">Start</button>
+            <button onclick="pause()">Pause</button>
+            <button onclick="reset()">Reset</button>
+            <button onclick="lap()">Split</button>
+        </div>
+
+        <ul id="laps"></ul>
+    </div>
+</div>
+
+<!-- HOW IT WORKS -->
+<section class="info">
+    <h2>⏱ How It Works</h2>
+
+    <div class="info-box">
+        <div class="info-card">
+            <h3>▶ Start</h3>
+            <p>Begins the stopwatch and starts counting time.</p>
+        </div>
+
+        <div class="info-card">
+            <h3>⏸ Pause</h3>
+            <p>Stops the timer temporarily without resetting time.</p>
+        </div>
+
+        <div class="info-card">
+            <h3>🔄 Reset</h3>
+            <p>Resets the stopwatch back to 00:00:00.</p>
+        </div>
+
+        <div class="info-card">
+            <h3>📊 Lap</h3>
+            <p>Records the current time while the stopwatch continues running.</p>
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<div class="footer">
+    <p>© 2026 Stopwatch App | Web Project</p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
